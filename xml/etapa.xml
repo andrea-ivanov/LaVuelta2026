@@ -31,7 +31,7 @@
     </galeriaVideos>
 
     <galeriaSonidos>
-        <sonido ruta="multimedia/podcast_alcossebre.mp3">Podcast de Alcossebre</sonido>
+        <sonido ruta="multimedia/historia-equipo.mp3">Historia del equipo</sonido>
     </galeriaSonidos>
 
     <coordenadasSalida longitud="0.246447" longitudUnidad="grados" latitud="40.252003"

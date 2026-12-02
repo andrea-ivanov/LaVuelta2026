@@ -32,7 +32,6 @@ class Noticias {
         $section.append($h2);
 
         datos.data.forEach((noticia) => {
-            const $article = $("<article></article>");
             const $h3 = $("<h3></h3>").text(noticia.title);
             const $pEntradilla = $("<p></p>").text(noticia.description || noticia.snippet || "");
             const $a = $("<a></a>")
@@ -41,8 +40,7 @@ class Noticias {
                 .attr("rel", "noopener noreferrer")
                 .text("Leer noticia en " + (noticia.source || "la fuente"));
             const $pEnlace = $("<p></p>").append($a);
-            $article.append($h3, $pEntradilla, $pEnlace);
-            $section.append($article);
+            $section.append($h3, $pEntradilla, $pEnlace);
         });
         $("main").append($section);
     }
