@@ -1,38 +1,76 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 800 400" width="640" height="320">
-  <polyline
-    points="50,250 50.0,246.42175572519085 57.06243602865916,225.21469465648855 62.58955987717503,211.9513358778626 68.42374616171955,214.3368320610687 69.34493346980553,214.2175572519084 71.49437052200614,213.7166030534351 73.02968270214943,211.97519083969465 74.56499488229272,209.99522900763358 82.2415557830092,188.40648854961833 86.23336745138178,179.84255725190837 87.76867963152509,179.1030534351145 89.61105424769704,196.0162213740458 91.453428863869,193.65458015267174 94.83111566018424,204.24618320610688 111.10542476970318,193.89312977099237 139.66223132036848,183.25381679389312 153.78710337768678,147.75763358778624 163.61310133060388,107.29961832061068 168.52610030706245,78.67366412213738 187.5639713408393,50.0 197.69703172978504,72.68606870229007 210.59365404298873,124.28435114503817 239.15046059365403,137.04675572519082 252.96827021494366,63.71660305343511 268.014329580348,89.62309160305344 276.3050153531218,124.73759541984732 293.1934493346981,176.55057251908397 312.53838280450356,176.02576335877862 317.4513817809621,183.13454198473283 322.057318321392,180.3912213740458 339.25281473899696,183.58778625954199 350.61412487205735,169.6564885496183 377.6356192425793,247.1851145038168 402.8147389969294,223.13931297709922 411.4124872057318,246.11164122137404 417.2466734902763,247.6145038167939 424.30910951893554,232.5381679389313 431.98567041965197,177.48091603053436 434.13510747185256,185.3530534351145 439.04810644831116,159.39885496183206 444.88229273285566,150.0 471.28966223132034,243.0820610687023 471.596724667349,244.51335877862596 478.9662231320368,249.4990458015267 498.618219037871,247.6145038167939 505.6806550665302,232.5381679389313 513.3572159672467,177.48091603053436 515.5066530194472,185.3530534351145 523.7973387922211,133.68320610687022 530.2456499488229,84.75667938931298 536.6939611054247,111.37881679389312 541.2998976458546,150.0 568.3213920163766,243.0820610687023 580.9109518935517,243.67843511450383 588.2804503582395,246.5648854961832 650.0,245.231393129771 650,250 50,250"
-    stroke="red" strokeWidth="4" fill="white" />
-  <text x="50.0" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">ALCOSSEBRE</text>
-  <text x="69.34493346980553" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Alcalá de Xivert</text>
-  <text x="111.10542476970318" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Les Coves de Vinromà</text>
-  <text x="139.66223132036848" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">La Torre d'en Doménec</text>
-  <text x="186.94984646878197" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Puerto de la Serratella</text>
-  <text x="210.59365404298873" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Albocàsser</text>
-  <text x="252.96827021494366" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Coll de la Bandereta</text>
-  <text x="293.1934493346981" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Benlloc</text>
-  <text x="339.25281473899696" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Cabanes</text>
-  <text x="411.4124872057318" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Benicàssim</text>
-  <text x="418.78198567041966" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">sprintIntermedio</text>
-  <text x="444.57523029682704" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Alto del Desierto de las Palmas</text>
-  <text x="478.9662231320368" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Benicàssim</text>
-  <text x="530.2456499488229" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Puerto El Bartolo (Bonificado)</text>
-  <text x="541.2998976458546" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">Alto del Desierto de las Palmas</text>
-  <text x="650.0" y="260" style="writing-mode: tb; glyph-orientation-vertical: 0;"
-    font-family="sans-serif" font-size="9">CASTELLÓ</text>
+  <line x1="55" y1="250.0" x2="705" y2="250.0" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="253.0" font-family="sans-serif" font-size="8">0 m</text>
+  <line x1="55" y1="226.14503816793894" x2="705" y2="226.14503816793894" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="229.14503816793894" font-family="sans-serif" font-size="8">100 m</text>
+  <line x1="55" y1="202.29007633587787" x2="705" y2="202.29007633587787" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="205.29007633587787" font-family="sans-serif" font-size="8">200 m</text>
+  <line x1="55" y1="178.4351145038168" x2="705" y2="178.4351145038168" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="181.4351145038168" font-family="sans-serif" font-size="8">300 m</text>
+  <line x1="55" y1="154.58015267175574" x2="705" y2="154.58015267175574" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="157.58015267175574" font-family="sans-serif" font-size="8">400 m</text>
+  <line x1="55" y1="130.72519083969465" x2="705" y2="130.72519083969465" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="133.72519083969465" font-family="sans-serif" font-size="8">500 m</text>
+  <line x1="55" y1="106.87022900763358" x2="705" y2="106.87022900763358" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="109.87022900763358" font-family="sans-serif" font-size="8">600 m</text>
+  <line x1="55" y1="83.01526717557252" x2="705" y2="83.01526717557252" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="86.01526717557252" font-family="sans-serif" font-size="8">700 m</text>
+  <line x1="55" y1="59.16030534351145" x2="705" y2="59.16030534351145" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="12" y="62.16030534351145" font-family="sans-serif" font-size="8">800 m</text>
+  <line x1="55" y1="50" x2="705" y2="50" stroke="#c0c0c0" stroke-width="0.7" />
+  <text x="12" y="53" style="font-weight: bold;" font-family="sans-serif" font-size="8">838 m</text>
+  <line x1="55.0" y1="50" x2="55.0" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="55.0" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">0km</text>
+  <text x="55.0" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">ALCOSSEBRE</text>
+  <line x1="75.95701125895599" y1="50" x2="75.95701125895599" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="75.95701125895599" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">6km</text>
+  <text x="75.95701125895599" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Alcalá de Xivert</text>
+  <line x1="121.19754350051177" y1="50" x2="121.19754350051177" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="121.19754350051177" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">20km</text>
+  <text x="121.19754350051177" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Les Coves de Vinromà</text>
+  <line x1="152.13408393039919" y1="50" x2="152.13408393039919" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="152.13408393039919" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">29km</text>
+  <text x="152.13408393039919" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">La Torre d'en Doménec</text>
+  <line x1="203.36233367451382" y1="50" x2="203.36233367451382" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="203.36233367451382" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">45km</text>
+  <text x="203.36233367451382" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Puerto de la Serratella</text>
+  <line x1="228.9764585465711" y1="50" x2="228.9764585465711" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="228.9764585465711" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">52km</text>
+  <text x="228.9764585465711" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Albocàsser</text>
+  <line x1="274.8822927328556" y1="50" x2="274.8822927328556" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="274.8822927328556" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">66km</text>
+  <text x="274.8822927328556" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Coll de la Bandereta</text>
+  <line x1="318.4595701125896" y1="50" x2="318.4595701125896" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="318.4595701125896" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">79km</text>
+  <text x="318.4595701125896" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Benlloc</text>
+  <line x1="368.3572159672467" y1="50" x2="368.3572159672467" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="368.3572159672467" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">94km</text>
+  <text x="368.3572159672467" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Cabanes</text>
+  <line x1="446.53019447287613" y1="50" x2="446.53019447287613" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="446.53019447287613" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">118km</text>
+  <text x="446.53019447287613" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Benicàssim</text>
+  <line x1="454.5138178096213" y1="50" x2="454.5138178096213" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="454.5138178096213" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">sprintIntermedio (120km)</text>
+  <line x1="482.45649948822927" y1="50" x2="482.45649948822927" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="482.45649948822927" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">128km</text>
+  <text x="482.45649948822927" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Alto del Desierto de las Palmas</text>
+  <line x1="519.7134083930398" y1="50" x2="519.7134083930398" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="519.7134083930398" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">140km</text>
+  <text x="519.7134083930398" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Benicàssim</text>
+  <line x1="575.2661207778915" y1="50" x2="575.2661207778915" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="575.2661207778915" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">156km</text>
+  <text x="575.2661207778915" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Puerto El Bartolo (Bonificado)</text>
+  <line x1="587.2415557830092" y1="50" x2="587.2415557830092" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="587.2415557830092" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">160km</text>
+  <text x="587.2415557830092" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">Alto del Desierto de las Palmas</text>
+  <line x1="705.0" y1="50" x2="705.0" y2="250" stroke="#d9d9d9" stroke-width="0.7" />
+  <text x="705.0" y="260" style="text-anchor: middle;" font-family="sans-serif" font-size="6">195km</text>
+  <text x="705.0" y="266" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="sans-serif" font-size="8.5">CASTELLÓ</text>
+  <polyline points="55,250 55.0,246.42175572519085 62.650972364380756,225.21469465648855 68.63868986693961,211.9513358778626 74.95905834186284,214.3368320610687 75.95701125895599,214.2175572519084 78.28556806550665,213.7166030534351 79.94882292732855,211.97519083969465 81.61207778915046,209.99522900763358 89.92835209825998,188.40648854961833 94.25281473899693,179.84255725190837 95.91606960081884,179.1030534351145 97.91197543500512,196.0162213740458 99.90788126919139,193.65458015267174 103.56704196519959,204.24618320610688 121.19754350051177,193.89312977099237 152.13408393039919,183.25381679389312 167.43602865916068,147.75763358778624 178.08085977482088,107.29961832061068 183.40327533265096,78.67366412213738 204.02763561924257,50.0 215.00511770726715,72.68606870229007 228.9764585465711,124.28435114503817 259.91299897645854,137.04675572519082 274.8822927328556,63.71660305343511 291.18219037871035,89.62309160305344 300.1637666325486,124.73759541984732 318.4595701125896,176.55057251908397 339.41658137154553,176.02576335877862 344.7389969293756,183.13454198473283 349.7287615148413,180.3912213740458 368.3572159672467,183.58778625954199 380.66530194472875,169.6564885496183 409.9385875127943,247.1851145038168 437.21596724667353,223.13931297709922 446.53019447287613,246.11164122137404 452.85056294779935,247.6145038167939 460.5015353121801,232.5381679389313 468.81780962128965,177.48091603053436 471.1463664278403,185.3530534351145 476.4687819856704,159.39885496183206 482.7891504605936,150.0 511.3971340839304,243.0820610687023 511.72978505629476,244.51335877862596 519.7134083930398,249.4990458015267 541.0030706243602,247.6145038167939 548.654042988741,232.5381679389313 556.9703172978506,177.48091603053436 559.2988741044012,185.3530534351145 568.2804503582395,133.68320610687022 575.2661207778915,84.75667938931298 582.2517911975435,111.37881679389312 587.2415557830092,150.0 616.5148413510748,243.0820610687023 630.1535312180143,243.67843511450383 638.1371545547595,246.5648854961832 705.0,245.231393129771 705,250 55,250" stroke="red" stroke-width="1.5" fill="none" />
+  <rect x="510" y="8" width="225" height="34" fill="white" stroke="#c0c0c0" stroke-width="0.8" />
+  <line x1="520" y1="20" x2="545" y2="20" stroke="red" stroke-width="1.5" />
+  <text x="552" y="23" style="font-weight: bold;" font-family="sans-serif" font-size="8.5">Perfil de altitud (m)</text>
+  <line x1="520" y1="33" x2="545" y2="33" stroke="#c0c0c0" stroke-width="0.8" />
+  <text x="552" y="36" font-family="sans-serif" font-size="8">Guías: 100 m / km (195.4 km)</text>
 </svg>
