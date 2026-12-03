@@ -149,6 +149,18 @@ form button {
     margin-top: 0.5em;
 }
 
+/* Especificidad: 003 */
+main>section img {
+    max-width: 640px;
+    height: auto;
+}
+
+/* Especificidad: 002 */
+main>div {
+    width: 100%;
+    height: 500px;
+}
+
 @media (max-width: 1024px) {
 
     /* Especificidad: 002 */
@@ -211,5 +223,15 @@ form button {
     header>button {
         display: block;
         margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002 */
+    main>div {
+        height: 350px;
+    }
+
+    /* Especificidad: 003 */
+    main>section img {
+        max-width: 100%;
     }
 }
