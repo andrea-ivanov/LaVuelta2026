@@ -73,19 +73,19 @@ header nav a[aria-current="page"] {
 }
 
 /* Especificidad: 003 */
-search+nav>ol {
+div:has(search)+nav>ol {
     font-size: 0.85em;
     list-style: none;
     padding-left: 0;
 }
 
 /* Especificidad: 004 */
-search+nav>ol>li {
+div:has(search)+nav>ol>li {
     display: inline;
 }
 
 /* Especificidad: 014 */
-search+nav>ol>li:last-child {
+div:has(search)+nav>ol>li:last-child {
     font-weight: bold;
 }
 
