@@ -34,14 +34,14 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <h1>
         <a href="../index.html" title="Pagina principal">LaVuelta2026</a>
     </h1>
-    <button type="../button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+    <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
     <nav>
         <a href="../index.html" title="Pagina principal">Inicio</a>
         <a href="../ciclista.html" title="Información del ciclista 131 - Markel Beloki ">Ciclista</a>
         <a href="../equipo.html"
             title="Información del equipo del ciclista seleccionado - EF EDUCATION - EASYPOST">Equipo</a>
         <a href="../etapa.html" title="Etapa 6 de la vuelta ciclista 2026">Etapa</a>
-        <a href="../meteorologia.html" title="Meteorologia de la etapa" aria-current="page">Meteorología</a>
+        <a href="../meteorologia.html" title="Meteorologia de la etapa">Meteorología</a>
         <a href="../clasificaciones.php" title="Clasificaciones La Vuelta 2026">Clasificaciones</a>
         <a href="../juegos.html" title="Página de juegos">Juegos</a>
         <a href="../ayuda.html" title="Sección de ayuda">Ayuda</a>
@@ -58,7 +58,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
             <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
         </search>
 
-        <a href="admin.php" title="Zona privada de administración">
+        <a href="admin.php" title="Zona privada de administración"  aria-current="page">
             <img src="../multimedia/admin.png" alt="icono admin" width="16" height="16" />
             Admin
         </a>
@@ -68,7 +68,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <ol>
         <li><a href="../index.html" title="Pagina principal">Inicio</a></li>
         <li>>></li>
-        <li>Meteorología</li>
+        <li>Admin</li>
     </ol>
 </nav>
 

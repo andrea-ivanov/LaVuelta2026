@@ -4,9 +4,9 @@
 /* ********************************************************/
 /*    DATOS ESTUDIANTE                                    */
 /* -------------------------------------------------------*/
-/*  Nombre y Apellidos: Andrea Invanov García             */
+/*  Nombre y Apellidos: Andrea Ivanov García              */
 /*  Correo electrónico (uniovi): UO294530@uniovi.es       */
-/*  Grupo de laboratorio: L                               */
+/*  Grupo de laboratorio: L11                             */
 /* ********************************************************/
 
 /* Especificidad: 002 */
@@ -55,6 +55,7 @@ section:has(article)>h3 {
 
 /* Especificidad: 001 */
 body {
+    margin: 0;
     display: grid;
     min-height: 100vh;
     grid-template-areas: "cabecera" "herramientas" "migas" "contenido" "pie";
@@ -109,6 +110,7 @@ search {
 /* Especificidad: 001 */
 main {
     grid-area: contenido;
+    padding: 0 2em;
 }
 
 /* Especificidad: 001 */
@@ -168,15 +170,32 @@ main>div {
     height: 500px;
 }
 
+/* Especificidad: 003 */
+article h2 + img {
+    width: 640px;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Especificidad: 002 */
+article + section {
+    margin-top: 3em;
+}
+
+/* Especificidad: 003 */
+article + section > h3 {
+    margin-top: 2em;
+    margin-bottom: 0.4em;
+}
+
 @media (max-width: 1024px) {
 
     /* Especificidad: 002 */
     section:has(article) {
-        grid-template-columns: repeat(2, 1fr);
-        /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
-    /* Especificidad: 001*/
+    /* Especificidad: 001, 002*/
     header,
     div:has(search) {
         flex-direction: column;
@@ -184,13 +203,13 @@ main>div {
 
     /* Especificidad: 002 */
     header>button {
-        display: block;
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
         margin-bottom: 0.5em;
     }
 
     /* Especificidad: 002*/
     header nav {
-        display: none;
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
     }
 
     /* Especificidad: 011 */
@@ -200,16 +219,16 @@ main>div {
         gap: 0.5em;
     }
 
-    /* Especificidad: 002*/
+    /* Especificidad: 003*/
     div:has(search)+nav {
         display: none;
     }
 
     /* Especificidad: 003 */
     article h2+img {
-        width: 100%;
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 640px */
         max-width: 640px;
-        height: auto;
+        height: 300px; /*ADVERTENCIA: redefinición de la propiedad con valor original 400px */
     }
 }
 
@@ -217,8 +236,7 @@ main>div {
 
     /* Especificidad: 002 */
     section:has(article) {
-        grid-template-columns: 1fr;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
     }
 
     /* Especificidad: 002 */
@@ -227,19 +245,13 @@ main>div {
         align-items: center;
     }
 
-    /* Especificidad: 002*/
-    header>button {
-        display: block;
-        margin-bottom: 0.5em;
-    }
-
     /* Especificidad: 002 */
     main>div {
-        height: 350px;
+        height: 350px; /*ADVERTENCIA: redefinición de la propiedad con valor original 500px */
     }
 
     /* Especificidad: 003 */
     main>section img {
-        max-width: 100%;
+        max-width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 640px */
     }
 }

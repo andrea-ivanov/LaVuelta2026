@@ -1,3 +1,10 @@
+<?php
+declare(strict_types=1);
+require_once 'php/controladorClasificaciones.php';
+$controlador = new ControladorClasificaciones();
+$contenidoMain = $controlador->obtenerContenidoMain();
+?>
+
 <!DOCTYPE HTML>
 
 <html lang="es">
@@ -68,9 +75,7 @@
 
     <main>
 
-        <h2>
-            Clasificaciones
-        </h2>
+        <?= $contenidoMain ?>
 
     </main>
     <footer>
