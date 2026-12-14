@@ -15,7 +15,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <title>LaVuelta2026: Clasificaciones</title>
 
     <meta name="author" content="Andrea Ivanov" />
-    <meta name="description" content="Documento clasificaciones.html del proyecto LaVuelta2026" />
+    <meta name="description" content="Documento clasificaciones.php del proyecto LaVuelta2026" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 

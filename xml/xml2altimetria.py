@@ -74,6 +74,9 @@ class Altimetria:
         longitud_total_node = root.find('.//ns:longitud', self.ns)
         longitud_total = float(longitud_total_node.text) if longitud_total_node is not None else 195.4
 
+        desnivel_node = root.find('.//ns:desnivel', self.ns)
+        desnivel = desnivel_node.text if desnivel_node is not None else "3094"
+
         puntos = []
 
         # Puntos de la etapa con XPath
@@ -118,9 +121,9 @@ class Altimetria:
             (195.4, 'CASTELLÓ')
         ]
 
-        self.generar_svg(puntos, textos_custom, longitud_total, output_svg)
+        self.generar_svg(puntos, textos_custom, longitud_total, desnivel, output_svg)
 
-    def generar_svg(self, puntos, textos, longitud_total, output_svg):
+    def generar_svg(self, puntos, textos, longitud_total, desnivel, output_svg):
         svg = Svg()
 
         width = 650
@@ -133,7 +136,17 @@ class Altimetria:
         if max_alt == 0:
             max_alt = 1000
 
-        # referencias de altitud
+        # polilínea del perfil cerrada por la base y rellena de rojo
+        str_puntos = f"{margin_x},{base_y} "
+        for p in puntos:
+            x = margin_x + (p[0] / longitud_total) * width
+            y = margin_y + height - (p[1] / max_alt) * height
+            str_puntos += f"{x},{y} "
+        str_puntos += f"{margin_x + width},{base_y} {margin_x},{base_y}"
+
+        svg.addPolyline(str_puntos, 'red', '1.5', 'red')
+
+        # cuadrícula horizontal (referencias de altitud) por encima del rojo
         for alt in range(0, int(max_alt) + 1, 100):
             y = margin_y + height - (alt / max_alt) * height
             svg.addLine(margin_x, y, margin_x + width, y, '#d9d9d9', '0.7')
@@ -142,7 +155,7 @@ class Altimetria:
         svg.addLine(margin_x, margin_y, margin_x + width, margin_y, '#c0c0c0', '0.7')
         svg.addText(f"{int(max_alt)} m", 12, margin_y + 3, 'sans-serif', '8', 'font-weight: bold;')
 
-        # textos de las localidades y puertos
+        # cuadrícula vertical (localidades y puertos) por encima del rojo
         for t in textos:
             x = margin_x + (t[0] / longitud_total) * width
             svg.addLine(x, margin_y, x, base_y, '#d9d9d9', '0.7')
@@ -151,15 +164,8 @@ class Altimetria:
                 svg.addText(km_texto, x, base_y + 10, 'sans-serif', '6', 'text-anchor: middle;')
             svg.addText(t[1], x, base_y + 16, 'sans-serif', '8.5', 'writing-mode: tb; glyph-orientation-vertical: 0;')
 
-        # polilínea del perfil cerrada por la base
-        str_puntos = f"{margin_x},{base_y} "
-        for p in puntos:
-            x = margin_x + (p[0] / longitud_total) * width
-            y = margin_y + height - (p[1] / max_alt) * height
-            str_puntos += f"{x},{y} "
-        str_puntos += f"{margin_x + width},{base_y} {margin_x},{base_y}"
-
-        svg.addPolyline(str_puntos, 'red', '1.5', 'none')
+        # desnivel positivo al pie en horizontal
+        svg.addText(f"Desnivel positivo: {desnivel} m", margin_x, 390, 'sans-serif', '10', 'font-weight: bold;')
 
         # leyenda
         svg.addRect(510, 8, 225, 34, 'white', '#c0c0c0', '0.8')
