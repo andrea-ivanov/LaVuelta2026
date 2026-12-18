@@ -69,7 +69,7 @@ class Equipo {
     async leerEquipo() {
         const response = await fetch("js/lavuelta.json");
         const data = await response.json();
-        const equipoData = this.equipos.find(eq => eq.codigoUci === this.codigoUCI);
+        const equipoData = data.equipos.find(eq => eq.codigo_uci === this.codigoUCI);
         if (equipoData && equipoData.corredores) {
             this.alinearCiclistas(equipoData.corredores);
             this.mostrarAlineacion();

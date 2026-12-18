@@ -116,6 +116,12 @@ main {
 }
 
 /* Especificidad: 001 */
+pre {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+/* Especificidad: 001 */
 footer {
     grid-area: pie;
     display: flex;
@@ -197,6 +203,11 @@ article + section > h3 {
         grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
+    /* Especificidad: 002 */
+    div:has(search) {
+        justify-self: center; /*ADVERTENCIA: redefinición de la propiedad con valor original end */
+    }
+
     /* Especificidad: 001, 002*/
     header,
     div:has(search) {
@@ -223,6 +234,7 @@ article + section > h3 {
 
     /* Especificidad: 003*/
     div:has(search)+nav {
+        padding: 0 2em;
         display: none;
     }
 
