@@ -85,6 +85,7 @@ header>button {
 /* Especificidad: 003 */
 div:has(search)+nav {
     grid-area: migas;
+    padding: 0 1em;
 }
 
 /* Especificidad: 002 */
