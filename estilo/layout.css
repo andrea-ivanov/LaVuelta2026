@@ -114,6 +114,7 @@ search {
 main {
     grid-area: contenido;
     padding: 0 2em;
+    min-width: 0;
 }
 
 /* Especificidad: 001 */
