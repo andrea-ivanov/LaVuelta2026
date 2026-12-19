@@ -45,7 +45,8 @@ class Buscador {
         const texto = input.value.trim();
         if (texto === "") return;
 
-        const regexp = new RegExp(texto, "gi");
+        const textoEscapado = texto.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const regexp = new RegExp(textoEscapado, "gi");
         const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
         const resultados = [];
 
@@ -76,6 +77,11 @@ class Buscador {
                 n.replaceWith(...span.childNodes);
             }
         });
+
+        const primerResultado = document.querySelector("mark");
+        if (primerResultado) {
+            primerResultado.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
     }
 }
 

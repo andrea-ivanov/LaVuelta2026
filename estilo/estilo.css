@@ -122,3 +122,9 @@ input[type="search"] {
     border: none;
     outline: none;
 }
+
+/* Especificidad: 003 */
+section:has(pre)>h3 {
+    background-color: var(--color-blanco);
+    color: var(--color-secundario);
+}

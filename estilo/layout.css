@@ -123,6 +123,13 @@ pre {
     max-width: 100%;
 }
 
+/* Especificidad: 003 */
+section:has(pre)>h3 {
+    position: sticky;
+    top: 0;
+    padding: 0.5em 0;
+}
+
 /* Especificidad: 001 */
 footer {
     grid-area: pie;
