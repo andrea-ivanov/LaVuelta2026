@@ -128,3 +128,13 @@ section:has(pre)>h3 {
     background-color: var(--color-blanco);
     color: var(--color-secundario);
 }
+
+/* Especificidad: 001 */
+h2 {
+    font-size: 1.8em;
+}
+
+/* Especificidad: 001 */
+h3 {
+    font-size: 1.4em;
+}

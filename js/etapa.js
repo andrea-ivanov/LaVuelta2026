@@ -69,11 +69,11 @@ class Etapa {
         $section.append($("<h3></h3>").text("Datos"));
 
         const $ulDatos = $("<ul></ul>");
-        $ulDatos.append($("<li></li>").text(`Longitud: ${longitud}`));
-        $ulDatos.append($("<li></li>").text(`Desnivel: ${desnivel}`));
-        $ulDatos.append($("<li></li>").text(`Ganador: ${nombreGanador} (${tiempoGanador})`));
-        $ulDatos.append($("<li></li>").text(`Coordenadas salida: ${salidaTxt}`));
-        $ulDatos.append($("<li></li>").text(`Coordenadas meta: ${llegadaTxt}`));
+        $ulDatos.append($("<li></li>").html(`<strong>Longitud:</strong> ${longitud}`));
+        $ulDatos.append($("<li></li>").html(`<strong>Desnivel:</strong> ${desnivel}`));
+        $ulDatos.append($("<li></li>").html(`<strong>Ganador:</strong> ${nombreGanador} (${tiempoGanador})`));
+        $ulDatos.append($("<li></li>").html(`<strong>Coordenadas salida:</strong> ${salidaTxt}`));
+        $ulDatos.append($("<li></li>").html(`<strong>Coordenadas meta:</strong> ${llegadaTxt}`));
         $section.append($ulDatos);
 
         $section.append($("<h4></h4>").text("Referencias"));
