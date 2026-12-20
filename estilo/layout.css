@@ -243,7 +243,6 @@ article + section > h3 {
 
     /* Especificidad: 003*/
     div:has(search)+nav {
-        padding: 0 2em;
         display: none;
     }
 
